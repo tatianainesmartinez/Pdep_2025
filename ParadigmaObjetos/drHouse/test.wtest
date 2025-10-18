@@ -1,0 +1,35 @@
+import Paciente.*
+import EnfermedadesInfecciosas.*
+import EnfermedadesAutoinmunes.*
+
+describe "drHouse"{
+    test "frank contrae malaria800"{
+        frank.contraerEnfermedad(malaria800)
+        // que pasa cuando contrae la enfermedad
+        // no pasa nada, por eso tengo que hacer que viva un dia para ver que onda
+        frank.vivirUnDia()
+        // ahora la enfermedad hizo efecto, por lo que aumento la temp de frank
+        assert.equals(36.8, frank.temperatura())
+    }
+
+    test "la malaria que contrajo logan se reproduce"{
+        malaria500.reproducir()
+        assert.equals(1000, malaria500.cantidadAmenaza())
+    }
+
+    test "logan vive un dia"{
+        logan.vivirUnDia()
+        assert.equals(0, logan.cantCelulasAfectadasPorAgresivas())  
+        assert.equals(lupus10000, logan.enfermedadQueMasAfecta())
+        assert.notThat(logan.enComa())
+    }
+
+    test "logan vive 31 dias" {
+        31.times({ _persona => logan.vivirUnDia() })         //me tira el does not understand apply si no pongo el _persona=>
+
+        assert.equals(10000, logan.cantCelulasAfectadasPorAgresivas())  
+        assert.equals(lupus10000, logan.enfermedadQueMasAfecta())
+        assert.that(logan.enComa())
+    }
+
+}

@@ -1,0 +1,110 @@
+ --ultimo punto
+noImportaPorCuantoGanarEsGanar x w = foldr1 (\n m -> x n m) . map w . filter ((>=200).velocidadMaxima.auto)
+
+--filter:: (a->Bool) -> [a] -> [a]
+--map :: (a->b) ->[a] -> [b]
+--foldr1 :: (a->a->a) -> [a] -> a
+
+--filter tiene que recibir algo de tipo [a] y devuelve algo de tipo [a]    
+-- map recibe w que tiene que ser (a->b) y  algo de tipo [a] y devuelve algo de tipo [b]
+--foldr1 recibe una funcion lambda de tipo (b->b->b) y recibe lo que devolvio map que es de tipo [b] para devolver algo de tipo b
+
+--filter ((>=200).velocidadMaxima.auto) :: [a] -> [a]
+-- map w :: [a] ->[b]
+--foldr1 (\n m -> x n m) :: [b] -> b 
+
+
+
+[17:56]
+ fa :: (Ord t1, Num t2) => (t1 -> a -> t1) -> t1 -> (t2 -> a -> Bool) -> [a] -> Bool
+fa a b c = any ((> b).a b).filter (c 10)
+
+{--
+Conclusión: tipo general de f
+Juntando todo:
+
+a :: b -> x -> b
+
+b :: Ord b => b
+
+c 10 :: x -> Bool, por lo tanto:
+c :: Int -> x -> Bool
+
+f a b c :: [x] -> Bool
+
+f :: (Ord b, Num a) => (b -> t -> b) -> b -> (a -> t -> Bool) -> [t] -> Bool
+
+--} 
+[17:57]
+ 
+gongNeng arg1 arg2 arg3 = max arg1 . head . filter arg2 . map arg3  
+
+--gongNeng arg1 arg2 arg3 = (max arg1) . head . (filter arg2) . (map arg3)
+--                               m     .  h   .       f       .     p (x)    
+
+-- ¿Que tiene que recibir map? map recibe (a->b) y [a] mi funcion tiene que recibir algo de tipo [a]
+-- arg3 = (a->b)
+-- map arg3 [a] nos devuelve algo de tipo [b]
+-- ¿Que tiene que recibir filter? filter recibe (b->Bool) y [b]
+-- arg2 = (b -> Bool)
+-- ¿Que tiene que recibir max? Ord b => b -> b  y devuelve b
+-- arg1 = b
+
+--gongNeng :: Ord b => b -> ( b -> Bool) -> (a -> b) -> [a] -> b 
+
+
+
+
+
+
+
+
+noImportaPorCuantoGanarEsGanar x w = foldr1 (\n m -> x n m) . map w . filter ((>=200).velocidadMaxima.auto)
+
+-foldr1 :: Foldable t => (a -> a -> a) -> t a -> a
+x n m = a
+
+x= (a->a->a)  y= [b]
+
+--map :: (a -> b) -> [a] -> [b]
+osea w = (a-> b)   y= [b]
+
+-filter :: (a->Bool)-> [a] -> [a]
+y = [a]
+
+y::[Auto]    w:: [Auto] -> [a]   x:: a->a->a  noImportaPorCuantoGanarEsGanar x w :: (a->a->a) -> ([Auto]->a) -> [Auto] -> a  
+
+(t -> t -> t) -> (Conductor -> t) -> [Conductor] -> t BIEN
+
+
+
+
+
+
+gongNeng arg1 arg2 arg3 = max arg1 . head . filter arg2 . map arg3  
+
+max :: Ord b => b -> b -> b
+
+arg1 = b    arg4 = head . filter arg2 . map arg3 a    devuelve algo de tipo b
+
+head :: [b] -> b
+filter arg2 . map arg3 a = [a]
+
+filter :: (b -> Bool) -> [b] -> [b]
+
+arg2 = (b -> Bool)
+
+map :: (a -> b) -> [a] -> [b]
+
+agr3 = (a -> b)                        arg4 = [a]
+
+gongNeng arg1 arg2 arg3 ::( Ord b) => b -> (b->Bool) -> (a->b) -> [a] -> b  
+
+Ord b => b -> ( b -> Bool) -> (a -> b) -> [a] -> b  BIEN
+
+
+
+
+
+fa a b c = any ((> b).a b).filter (c 10)
+

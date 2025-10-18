@@ -1,0 +1,126 @@
+{"level":"info","message":"⌛ Building environment","timeElapsed":139,"timestamp":"2025-10-02T23:04:12.396Z"}
+{"level":"info","message":"⌛ Validating drHouse/example.wlk","timeElapsed":118,"timestamp":"2025-10-02T23:04:13.017Z"}
+{"level":"info","message":"⌛ Validating tamagotchi/testExample.wtest","timeElapsed":101,"timestamp":"2025-10-02T23:04:13.195Z"}
+{"level":"info","message":"⌛ Validating guia1/example.wlk","timeElapsed":110,"timestamp":"2025-10-02T23:04:13.662Z"}
+{"level":"info","message":"⌛ Building environment","timeElapsed":114,"timestamp":"2025-10-02T23:04:16.072Z"}
+{"level":"info","message":"Removing diagnostics from /c:/Users/Tatia/Desktop/ParadigmaObjetos/drHouse/example.wlk","timestamp":"2025-10-02T23:04:16.243Z"}
+{"level":"info","message":"⌛ Building environment","timeElapsed":143,"timestamp":"2025-10-02T23:04:17.482Z"}
+{"level":"info","message":"Removing diagnostics from /c:/Users/Tatia/Desktop/ParadigmaObjetos/drHouse/README.md","timestamp":"2025-10-02T23:04:17.662Z"}
+{"level":"info","message":"Removing diagnostics from /c:/Users/Tatia/Desktop/ParadigmaObjetos/drHouse/testExample.wtest","timestamp":"2025-10-02T23:04:20.447Z"}
+{"level":"info","message":"⌛ Building environment","timeElapsed":103,"timestamp":"2025-10-02T23:04:23.585Z"}
+{"level":"info","message":"Removing diagnostics from /c:/Users/Tatia/Desktop/ParadigmaObjetos/guia1/README.md","timestamp":"2025-10-02T23:04:23.786Z"}
+{"level":"info","message":"⌛ Building environment","timeElapsed":108,"timestamp":"2025-10-02T23:04:24.423Z"}
+{"level":"info","message":"Removing diagnostics from /c:/Users/Tatia/Desktop/ParadigmaObjetos/guia1/example.wlk","timestamp":"2025-10-02T23:04:24.596Z"}
+{"level":"info","message":"⌛ Building environment","timeElapsed":122,"timestamp":"2025-10-02T23:04:25.520Z"}
+{"level":"info","message":"Removing diagnostics from /c:/Users/Tatia/Desktop/ParadigmaObjetos/guia1/testExample.wtest","timestamp":"2025-10-02T23:04:25.678Z"}
+{"level":"info","message":"⌛ Building environment","timeElapsed":113,"timestamp":"2025-10-02T23:04:38.221Z"}
+{"level":"info","message":"Removing diagnostics from /c:/Users/Tatia/Desktop/ParadigmaObjetos/guia2/README.md","timestamp":"2025-10-02T23:04:38.396Z"}
+{"level":"info","message":"⌛ Building environment","timeElapsed":113,"timestamp":"2025-10-02T23:04:39.559Z"}
+{"level":"info","message":"Removing diagnostics from /c:/Users/Tatia/Desktop/ParadigmaObjetos/guia2/testExample.wtest","timestamp":"2025-10-02T23:04:39.735Z"}
+{"level":"info","message":"⌛ Building environment","timeElapsed":105,"timestamp":"2025-10-02T23:04:40.415Z"}
+{"level":"info","message":"Removing diagnostics from /c:/Users/Tatia/Desktop/ParadigmaObjetos/guia2/example.wlk","timestamp":"2025-10-02T23:04:40.577Z"}
+{"level":"info","message":"Removing diagnostics from /c:/Users/Tatia/Desktop/ParadigmaObjetos/tamagotchi/example.wlk","timestamp":"2025-10-02T23:04:41.964Z"}
+{"level":"info","message":"⌛ Building environment","timeElapsed":121,"timestamp":"2025-10-02T23:04:42.802Z"}
+{"level":"info","message":"Removing diagnostics from /c:/Users/Tatia/Desktop/ParadigmaObjetos/tamagotchi/testExample.wtest","timestamp":"2025-10-02T23:04:42.952Z"}
+{"level":"info","message":"Removing diagnostics from /c:/Users/Tatia/Desktop/ParadigmaObjetos/tamagotchi/README.md","timestamp":"2025-10-02T23:04:43.841Z"}
+{"level":"info","message":"⌛ Validating drHouse/EnfermedadesAutoinmunes.wlk","timeElapsed":110,"timestamp":"2025-10-02T23:05:11.119Z"}
+{"level":"info","message":"⌛ Validating drHouse/EnfermedadesAutoinmunes.wlk","timeElapsed":115,"timestamp":"2025-10-02T23:05:16.029Z"}
+{"level":"info","message":"⌛ Validating drHouse/EnfermedadesInfecciosas.wlk","timeElapsed":103,"timestamp":"2025-10-02T23:05:34.094Z"}
+{"level":"info","message":"⌛ Validating drHouse/Peciente.wlk","timeElapsed":108,"timestamp":"2025-10-02T23:05:43.107Z"}
+{"level":"info","message":"⌛ Building environment","timeElapsed":103,"timestamp":"2025-10-02T23:05:51.027Z"}
+{"level":"info","message":"⌛ Validating drHouse/Paciente.wlk","timeElapsed":105,"timestamp":"2025-10-02T23:05:51.237Z"}
+{"level":"info","message":"Removing diagnostics from /c:/Users/Tatia/Desktop/ParadigmaObjetos/drHouse/Peciente.wlk","timestamp":"2025-10-02T23:05:51.237Z"}
+{"level":"info","message":"⌛ Validating drHouse/Paciente.wlk","timeElapsed":112,"timestamp":"2025-10-02T23:05:57.019Z"}
+{"level":"info","message":"⌛ Validating drHouse/test.wtest","timeElapsed":104,"timestamp":"2025-10-02T23:06:03.344Z"}
+{"level":"info","message":"⌛ Validating drHouse/test.wtest","timeElapsed":110,"timestamp":"2025-10-02T23:06:11.415Z"}
+{"level":"info","message":"⌛ Validating guia2/ej1/pepita.wlk","timeElapsed":114,"timestamp":"2025-10-02T23:07:01.597Z"}
+{"level":"info","message":"⌛ Validating guia2/ej1/pepita.wlk","timeElapsed":114,"timestamp":"2025-10-02T23:07:11.830Z"}
+{"level":"info","message":"⌛ Validating guia2/ej1/caseros.wlk","timeElapsed":150,"timestamp":"2025-10-02T23:07:20.534Z"}
+{"level":"info","message":"⌛ Validating guia2/ej1/caseros.wlk","timeElapsed":116,"timestamp":"2025-10-02T23:07:27.775Z"}
+{"level":"error","message":"✘ Failed to rebuild document Failed to parse guia2/ej1/pepita.wlk: \n-- PARSING FAILED --------------------------------------------------\n\n   7 |   method volar(kilometro) {                                 // cuando vuela, consume un joule por cada kilómetro que vuela, más 10 joules de \"costo fijo\" en cada vuelo.\n   8 |     energia = energia - kilometro * 3 - 10                  // cuando come, adquiere 4 joules por cada gramo que come.\n>  9 |   }\n     |   ^\n  10 | \n  11 |   method comer(gramos) {\n\nExpected one of the following: \n\n'@', 'class', 'const', 'describe', 'mixin', 'object', 'only', 'package', 'program', 'test', 'var', '{', EOF, comment, not \"}\r\n\r\n  \", whitespace\n","stack":"Error: Failed to parse guia2/ej1/pepita.wlk: \n-- PARSING FAILED --------------------------------------------------\n\n   7 |   method volar(kilometro) {                                 // cuando vuela, consume un joule por cada kilómetro que vuela, más 10 joules de \"costo fijo\" en cada vuelo.\n   8 |     energia = energia - kilometro * 3 - 10                  // cuando come, adquiere 4 joules por cada gramo que come.\n>  9 |   }\n     |   ^\n  10 | \n  11 |   method comer(gramos) {\n\nExpected one of the following: \n\n'@', 'class', 'const', 'describe', 'mixin', 'object', 'only', 'package', 'program', 'test', 'var', '{', EOF, comment, not \"}\r\n\r\n  \", whitespace\n\n    at c:\\Users\\Tatia\\.vscode\\extensions\\uqbar.wollok-lsp-ide-0.5.3\\out\\server\\src\\server.js:2348:13026\n    at Array.map (<anonymous>)\n    at W1n (c:\\Users\\Tatia\\.vscode\\extensions\\uqbar.wollok-lsp-ide-0.5.3\\out\\server\\src\\server.js:2348:12950)\n    at U2.buildEnvironmentFrom (c:\\Users\\Tatia\\.vscode\\extensions\\uqbar.wollok-lsp-ide-0.5.3\\out\\server\\src\\server.js:2393:5254)\n    at U2.updateEnvironmentWith (c:\\Users\\Tatia\\.vscode\\extensions\\uqbar.wollok-lsp-ide-0.5.3\\out\\server\\src\\server.js:2393:4989)\n    at JF (c:\\Users\\Tatia\\.vscode\\extensions\\uqbar.wollok-lsp-ide-0.5.3\\out\\server\\src\\server.js:2393:7383)\n    at F3.invoke (c:\\Users\\Tatia\\.vscode\\extensions\\uqbar.wollok-lsp-ide-0.5.3\\out\\server\\src\\server.js:3:157334)\n    at o.fire (c:\\Users\\Tatia\\.vscode\\extensions\\uqbar.wollok-lsp-ide-0.5.3\\out\\server\\src\\server.js:3:158104)\n    at c:\\Users\\Tatia\\.vscode\\extensions\\uqbar.wollok-lsp-ide-0.5.3\\out\\server\\src\\server.js:37:57871\n    at Zr (c:\\Users\\Tatia\\.vscode\\extensions\\uqbar.wollok-lsp-ide-0.5.3\\out\\server\\src\\server.js:8:1561)","timestamp":"2025-10-02T23:07:33.688Z"}
+{"level":"info","message":"⌛ Validating guia2/ej2/raton.wlk","timeElapsed":116,"timestamp":"2025-10-02T23:08:03.172Z"}
+{"level":"info","message":"⌛ Validating guia2/ej2/raton.wlk","timeElapsed":117,"timestamp":"2025-10-02T23:08:07.514Z"}
+{"level":"info","message":"⌛ Validating guia2/ej2/tom.wlk","timeElapsed":110,"timestamp":"2025-10-02T23:08:11.198Z"}
+{"level":"info","message":"⌛ Validating guia2/ej2/tom.wlk","timeElapsed":114,"timestamp":"2025-10-02T23:08:16.393Z"}
+{"level":"error","message":"✘ Failed to rebuild document Failed to parse guia2/ej2/tom.wlk: \n-- PARSING FAILED --------------------------------------------------\n\n  13 |         velocidad = 5 * tiempo + energia / 10                 // La velocidad de tom es 5 metros x segundo + (energia medida en joules / 10). \n  14 |         energia = energia - 0.5 * (tiempo * 5)                // Cuando tom corre, su energía disminuye en (0.5 x cantidad de metros que corrió).\n> 15 |     }\n     |     ^\n  16 | \n  17 |     method meConvieneComerRatonA(unRaton, unaDistancia){\n\nExpected one of the following: \n\n'@', 'class', 'const', 'describe', 'mixin', 'object', 'only', 'package', 'program', 'test', 'var', '{', EOF, comment, not \"}\r\n\r\n    \", whitespace\n","stack":"Error: Failed to parse guia2/ej2/tom.wlk: \n-- PARSING FAILED --------------------------------------------------\n\n  13 |         velocidad = 5 * tiempo + energia / 10                 // La velocidad de tom es 5 metros x segundo + (energia medida en joules / 10). \n  14 |         energia = energia - 0.5 * (tiempo * 5)                // Cuando tom corre, su energía disminuye en (0.5 x cantidad de metros que corrió).\n> 15 |     }\n     |     ^\n  16 | \n  17 |     method meConvieneComerRatonA(unRaton, unaDistancia){\n\nExpected one of the following: \n\n'@', 'class', 'const', 'describe', 'mixin', 'object', 'only', 'package', 'program', 'test', 'var', '{', EOF, comment, not \"}\r\n\r\n    \", whitespace\n\n    at c:\\Users\\Tatia\\.vscode\\extensions\\uqbar.wollok-lsp-ide-0.5.3\\out\\server\\src\\server.js:2348:13026\n    at Array.map (<anonymous>)\n    at W1n (c:\\Users\\Tatia\\.vscode\\extensions\\uqbar.wollok-lsp-ide-0.5.3\\out\\server\\src\\server.js:2348:12950)\n    at U2.buildEnvironmentFrom (c:\\Users\\Tatia\\.vscode\\extensions\\uqbar.wollok-lsp-ide-0.5.3\\out\\server\\src\\server.js:2393:5254)\n    at U2.updateEnvironmentWith (c:\\Users\\Tatia\\.vscode\\extensions\\uqbar.wollok-lsp-ide-0.5.3\\out\\server\\src\\server.js:2393:4989)\n    at JF (c:\\Users\\Tatia\\.vscode\\extensions\\uqbar.wollok-lsp-ide-0.5.3\\out\\server\\src\\server.js:2393:7383)\n    at F3.invoke (c:\\Users\\Tatia\\.vscode\\extensions\\uqbar.wollok-lsp-ide-0.5.3\\out\\server\\src\\server.js:3:157334)\n    at o.fire (c:\\Users\\Tatia\\.vscode\\extensions\\uqbar.wollok-lsp-ide-0.5.3\\out\\server\\src\\server.js:3:158104)\n    at c:\\Users\\Tatia\\.vscode\\extensions\\uqbar.wollok-lsp-ide-0.5.3\\out\\server\\src\\server.js:37:57871\n    at Zr (c:\\Users\\Tatia\\.vscode\\extensions\\uqbar.wollok-lsp-ide-0.5.3\\out\\server\\src\\server.js:8:1561)","timestamp":"2025-10-02T23:08:24.105Z"}
+{"level":"info","message":"⌛ Validating guia2/ej3/bonoPresentismo.wlk","timeElapsed":115,"timestamp":"2025-10-02T23:08:45.852Z"}
+{"level":"info","message":"⌛ Validating guia2/ej3/bonoPresentismo.wlk","timeElapsed":122,"timestamp":"2025-10-02T23:08:52.016Z"}
+{"level":"info","message":"⌛ Validating guia2/ej3/bonoResultado.wlk","timeElapsed":113,"timestamp":"2025-10-02T23:09:02.204Z"}
+{"level":"info","message":"⌛ Validating guia2/ej3/categoria.wlk","timeElapsed":110,"timestamp":"2025-10-02T23:09:15.231Z"}
+{"level":"info","message":"⌛ Validating guia2/ej3/categoria.wlk","timeElapsed":144,"timestamp":"2025-10-02T23:09:19.547Z"}
+{"level":"info","message":"⌛ Validating guia2/ej3/pepe.wlk","timeElapsed":103,"timestamp":"2025-10-02T23:09:30.125Z"}
+{"level":"info","message":"⌛ Building environment","timeElapsed":103,"timestamp":"2025-10-02T23:09:45.430Z"}
+{"level":"info","message":"⌛ Validating guia2/ej4/celular.wlk","timeElapsed":129,"timestamp":"2025-10-02T23:10:02.254Z"}
+{"level":"info","message":"⌛ Validating guia2/ej4/celular.wlk","timeElapsed":135,"timestamp":"2025-10-02T23:10:08.703Z"}
+{"level":"info","message":"⌛ Building environment","timeElapsed":103,"timestamp":"2025-10-02T23:10:16.548Z"}
+{"level":"info","message":"⌛ Validating guia2/ej4/linea.wlk","timeElapsed":102,"timestamp":"2025-10-02T23:10:16.658Z"}
+{"level":"info","message":"⌛ Validating guia2/ej4/linea.wlk","timeElapsed":146,"timestamp":"2025-10-02T23:10:22.610Z"}
+{"level":"info","message":"⌛ Validating guia2/ej4/persona.wlk","timeElapsed":111,"timestamp":"2025-10-02T23:10:29.432Z"}
+{"level":"info","message":"⌛ Validating guia2/ej4/persona.wlk","timeElapsed":113,"timestamp":"2025-10-02T23:10:34.978Z"}
+{"level":"info","message":"⌛ Building environment","timeElapsed":112,"timestamp":"2025-10-02T23:10:44.086Z"}
+{"level":"info","message":"⌛ Building environment","timeElapsed":143,"timestamp":"2025-10-02T23:10:44.398Z"}
+{"level":"info","message":"⌛ Validating guia1/ej1/caseros.wlk","timeElapsed":113,"timestamp":"2025-10-02T23:10:44.511Z"}
+{"level":"info","message":"Removing diagnostics from /c:/Users/Tatia/Desktop/ParadigmaObjetos/guia2/ej1","timestamp":"2025-10-02T23:10:44.511Z"}
+{"level":"info","message":"⌛ Validating guia1/ej1/pepita.wlk","timeElapsed":105,"timestamp":"2025-10-02T23:10:44.618Z"}
+{"level":"info","message":"⌛ Building environment","timeElapsed":135,"timestamp":"2025-10-02T23:10:48.623Z"}
+{"level":"info","message":"⌛ Validating guia1/ej2/raton.wlk","timeElapsed":102,"timestamp":"2025-10-02T23:10:48.727Z"}
+{"level":"info","message":"Removing diagnostics from /c:/Users/Tatia/Desktop/ParadigmaObjetos/guia2/ej2","timestamp":"2025-10-02T23:10:48.727Z"}
+{"level":"info","message":"⌛ Validating guia1/ej2/tom.wlk","timeElapsed":109,"timestamp":"2025-10-02T23:10:48.836Z"}
+{"level":"info","message":"⌛ Validating guia1/ej1/pepita.wlk","timeElapsed":102,"timestamp":"2025-10-02T23:10:49.080Z"}
+{"level":"info","message":"⌛ Building environment","timeElapsed":144,"timestamp":"2025-10-02T23:10:51.377Z"}
+{"level":"info","message":"⌛ Building environment","timeElapsed":139,"timestamp":"2025-10-02T23:10:51.518Z"}
+{"level":"info","message":"⌛ Validating guia1/ej3/bonoPresentismo.wlk","timeElapsed":111,"timestamp":"2025-10-02T23:10:51.629Z"}
+{"level":"info","message":"Removing diagnostics from /c:/Users/Tatia/Desktop/ParadigmaObjetos/guia2/ej3","timestamp":"2025-10-02T23:10:51.629Z"}
+{"level":"info","message":"⌛ Validating guia1/ej3/categoria.wlk","timeElapsed":101,"timestamp":"2025-10-02T23:10:51.730Z"}
+{"level":"info","message":"⌛ Validating guia1/ej2/tom.wlk","timeElapsed":136,"timestamp":"2025-10-02T23:10:52.333Z"}
+{"level":"info","message":"⌛ Validating guia1/ej2/raton.wlk","timeElapsed":101,"timestamp":"2025-10-02T23:10:52.435Z"}
+{"level":"info","message":"⌛ Building environment","timeElapsed":111,"timestamp":"2025-10-02T23:10:53.581Z"}
+{"level":"info","message":"⌛ Validating guia1/ej4/celular.wlk","timeElapsed":111,"timestamp":"2025-10-02T23:10:53.801Z"}
+{"level":"info","message":"Removing diagnostics from /c:/Users/Tatia/Desktop/ParadigmaObjetos/guia2/ej4","timestamp":"2025-10-02T23:10:53.801Z"}
+{"level":"info","message":"⌛ Validating guia1/ej4/linea.wlk","timeElapsed":101,"timestamp":"2025-10-02T23:10:53.902Z"}
+{"level":"info","message":"⌛ Validating guia1/ej3/pepe.wlk","timeElapsed":141,"timestamp":"2025-10-02T23:10:54.578Z"}
+{"level":"info","message":"⌛ Validating guia2/microEmpresarios/apurado.wlk","timeElapsed":148,"timestamp":"2025-10-02T23:11:26.246Z"}
+{"level":"info","message":"⌛ Validating guia2/microEmpresarios/apurado.wlk","timeElapsed":121,"timestamp":"2025-10-02T23:11:31.142Z"}
+{"level":"info","message":"⌛ Validating guia2/microEmpresarios/claustrofobico.wlk","timeElapsed":114,"timestamp":"2025-10-02T23:11:40.965Z"}
+{"level":"info","message":"⌛ Validating guia2/microEmpresarios/claustrofobico.wlk","timeElapsed":125,"timestamp":"2025-10-02T23:11:47.710Z"}
+{"level":"info","message":"⌛ Validating guia2/microEmpresarios/fiaca.wlk","timeElapsed":115,"timestamp":"2025-10-02T23:12:24.272Z"}
+{"level":"info","message":"⌛ Validating guia2/microEmpresarios/fiaca.wlk","timeElapsed":112,"timestamp":"2025-10-02T23:12:30.027Z"}
+{"level":"info","message":"⌛ Validating guia2/microEmpresarios/micro.wlk","timeElapsed":187,"timestamp":"2025-10-02T23:12:55.929Z"}
+{"level":"info","message":"⌛ Validating guia2/microEmpresarios/micro.wlk","timeElapsed":143,"timestamp":"2025-10-02T23:13:01.579Z"}
+{"level":"info","message":"⌛ Validating guia2/microEmpresarios/moderado.wlk","timeElapsed":124,"timestamp":"2025-10-02T23:13:25.844Z"}
+{"level":"info","message":"⌛ Validating guia2/microEmpresarios/moderado.wlk","timeElapsed":116,"timestamp":"2025-10-02T23:13:36.138Z"}
+{"level":"info","message":"⌛ Validating guia2/microEmpresarios/moderado.wlk","timeElapsed":111,"timestamp":"2025-10-02T23:13:38.027Z"}
+{"level":"info","message":"⌛ Validating guia2/microEmpresarios/moderado.wlk","timeElapsed":102,"timestamp":"2025-10-02T23:13:38.228Z"}
+{"level":"info","message":"⌛ Validating guia2/microEmpresarios/moderado.wlk","timeElapsed":114,"timestamp":"2025-10-02T23:13:38.475Z"}
+{"level":"info","message":"⌛ Validating guia2/microEmpresarios/moderado.wlk","timeElapsed":104,"timestamp":"2025-10-02T23:13:38.652Z"}
+{"level":"info","message":"⌛ Validating guia2/microEmpresarios/obsecuentes.wlk","timeElapsed":110,"timestamp":"2025-10-02T23:13:48.310Z"}
+{"level":"info","message":"⌛ Building environment","timeElapsed":106,"timestamp":"2025-10-02T23:15:43.207Z"}
+{"level":"info","message":"⌛ Validating guia2/moneda/juego.wlk","timeElapsed":143,"timestamp":"2025-10-02T23:15:43.372Z"}
+{"level":"error","message":"✘ Validate text document error: RangeError: Maximum call stack size exceeded Maximum call stack size exceeded","stack":"RangeError: Maximum call stack size exceeded\n    at c:\\Users\\Tatia\\.vscode\\extensions\\uqbar.wollok-lsp-ide-0.5.3\\out\\server\\src\\server.js:38:6071\n    at Irn (c:\\Users\\Tatia\\.vscode\\extensions\\uqbar.wollok-lsp-ide-0.5.3\\out\\server\\src\\server.js:57:18600)\n    at c:\\Users\\Tatia\\.vscode\\extensions\\uqbar.wollok-lsp-ide-0.5.3\\out\\server\\src\\server.js:57:19086\n    at c:\\Users\\Tatia\\.vscode\\extensions\\uqbar.wollok-lsp-ide-0.5.3\\out\\server\\src\\server.js:38:6131\n    at Irn (c:\\Users\\Tatia\\.vscode\\extensions\\uqbar.wollok-lsp-ide-0.5.3\\out\\server\\src\\server.js:57:18600)\n    at c:\\Users\\Tatia\\.vscode\\extensions\\uqbar.wollok-lsp-ide-0.5.3\\out\\server\\src\\server.js:57:19025\n    at c:\\Users\\Tatia\\.vscode\\extensions\\uqbar.wollok-lsp-ide-0.5.3\\out\\server\\src\\server.js:38:6131\n    at Irn (c:\\Users\\Tatia\\.vscode\\extensions\\uqbar.wollok-lsp-ide-0.5.3\\out\\server\\src\\server.js:57:18600)\n    at c:\\Users\\Tatia\\.vscode\\extensions\\uqbar.wollok-lsp-ide-0.5.3\\out\\server\\src\\server.js:57:19227\n    at c:\\Users\\Tatia\\.vscode\\extensions\\uqbar.wollok-lsp-ide-0.5.3\\out\\server\\src\\server.js:38:6131","timestamp":"2025-10-02T23:15:48.621Z"}
+{"level":"info","message":"⌛ Validating guia2/moneda/juego.wlk","timeElapsed":138,"timestamp":"2025-10-02T23:15:48.622Z"}
+{"level":"info","message":"⌛ Validating guia2/moneda/juego.wlk","timeElapsed":104,"timestamp":"2025-10-02T23:21:22.037Z"}
+{"level":"info","message":"⌛ Building environment","timeElapsed":112,"timestamp":"2025-10-02T23:22:30.798Z"}
+{"level":"info","message":"⌛ Validating guia2/moneda/juego.wlk","timeElapsed":115,"timestamp":"2025-10-02T23:22:30.914Z"}
+{"level":"info","message":"⌛ Validating guia2/moneda/juego.wlk","timeElapsed":110,"timestamp":"2025-10-02T23:22:33.497Z"}
+{"level":"info","message":"⌛ Building environment","timeElapsed":261,"timestamp":"2025-10-02T23:22:45.357Z"}
+{"level":"info","message":"⌛ Building environment","timeElapsed":138,"timestamp":"2025-10-02T23:22:45.500Z"}
+{"level":"info","message":"⌛ Validating guia2/moneda/juego.wlk","timeElapsed":161,"timestamp":"2025-10-02T23:22:46.171Z"}
+{"level":"info","message":"⌛ Building environment","timeElapsed":101,"timestamp":"2025-10-02T23:22:46.508Z"}
+{"level":"info","message":"⌛ Building environment","timeElapsed":127,"timestamp":"2025-10-02T23:22:46.636Z"}
+{"level":"info","message":"⌛ Building environment","timeElapsed":131,"timestamp":"2025-10-02T23:22:46.771Z"}
+{"level":"info","message":"⌛ Validating guia2/moneda/juego.wlk","timeElapsed":202,"timestamp":"2025-10-02T23:22:46.975Z"}
+{"level":"info","message":"⌛ Building environment","timeElapsed":127,"timestamp":"2025-10-02T23:22:47.103Z"}
+{"level":"info","message":"⌛ Building environment","timeElapsed":171,"timestamp":"2025-10-02T23:22:47.279Z"}
+{"level":"info","message":"⌛ Building environment","timeElapsed":144,"timestamp":"2025-10-02T23:22:47.425Z"}
+{"level":"info","message":"⌛ Building environment","timeElapsed":161,"timestamp":"2025-10-02T23:22:47.587Z"}
+{"level":"info","message":"⌛ Building environment","timeElapsed":129,"timestamp":"2025-10-02T23:22:47.815Z"}
+{"level":"info","message":"⌛ Validating guia2/moneda/juego.wlk","timeElapsed":101,"timestamp":"2025-10-02T23:22:47.990Z"}
+{"level":"info","message":"⌛ Validating guia2/microEmpresarios/moderado.wlk","timeElapsed":163,"timestamp":"2025-10-02T23:22:48.153Z"}
+{"level":"info","message":"⌛ Validating guia2/microEmpresarios/obsecuentes.wlk","timeElapsed":140,"timestamp":"2025-10-02T23:22:48.294Z"}
+{"level":"info","message":"⌛ Building environment","timeElapsed":106,"timestamp":"2025-10-02T23:22:48.850Z"}
+{"level":"info","message":"⌛ Validating guia2/microEmpresarios/claustrofobico.wlk","timeElapsed":102,"timestamp":"2025-10-02T23:22:49.451Z"}
+{"level":"info","message":"⌛ Validating drHouse/EnfermedadesInfecciosas.wlk","timeElapsed":101,"timestamp":"2025-10-02T23:22:49.842Z"}
+{"level":"info","message":"⌛ Validating guia1/ej4/persona.wlk","timeElapsed":102,"timestamp":"2025-10-02T23:22:50.041Z"}
+{"level":"info","message":"⌛ Validating guia1/ej4/linea.wlk","timeElapsed":101,"timestamp":"2025-10-02T23:22:50.143Z"}
+{"level":"info","message":"⌛ Validating guia1/ej3/test.wtest","timeElapsed":101,"timestamp":"2025-10-02T23:22:50.537Z"}
+{"level":"info","message":"⌛ Validating guia1/ej3/pepe.wlk","timeElapsed":103,"timestamp":"2025-10-02T23:22:50.641Z"}
